@@ -1,0 +1,15 @@
+{
+  "name": "@veloursh/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Find, download and run uncensored open models on your own machine.",
+  "homepage": "https://velour.sh",
+  "repository": { "type": "git", "url": "git+https://github.com/velourdev/cli.git" },
+  "author": "Velour <arez@velour.sh>",
+  "bin": { "velour": "bin/velour.js" },
+  "files": ["bin", "src", "README.md"],
+  "engines": { "node": ">=20" },
+  "os": ["darwin"],
+  "cpu": ["arm64"],
+  "scripts": { "test": "node --test" }
+}
