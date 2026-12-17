@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://velour.sh">velour.sh</a> · <a href="https://velour.sh/docs">Docs</a> · <a href="https://x.com/useVelour">@useVelour</a>
+  <a href="https://velour.sh">velour.sh</a> · <a href="https://velour.sh/docs#cli">Docs</a> · <a href="https://x.com/useVelour">@useVelour</a>
 </p>
 
 > Early version, for Macs with Apple silicon.
@@ -20,8 +20,7 @@
 Needs Node 20 or newer.
 
 ```bash
-git clone https://github.com/velourdev/cli.git velour-cli
-cd velour-cli && npm link
+npm install -g https://github.com/velourdev/cli/tarball/main
 velour check
 ```
 
