@@ -5,6 +5,7 @@
   "description": "Find, download and run uncensored open models on your own machine.",
   "homepage": "https://velour.sh",
   "repository": { "type": "git", "url": "git+https://github.com/velourdev/cli.git" },
+  "license": "MIT",
   "author": "Velour <arez@velour.sh>",
   "bin": { "velour": "bin/velour.js" },
   "files": ["bin", "src", "README.md"],

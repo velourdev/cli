@@ -61,3 +61,7 @@ Hosted messages go to Velour and use your credit.
 - Everything is kept in `~/.velour`. Delete that folder to remove it all.
 
 Each model belongs to its maker and has its own licence. Makers call these models uncensored; Velour has not tested the local versions yet.
+
+## Licence
+
+[MIT](LICENSE) for the code in this repo. Models keep their own licences.
